@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aether Hello • Immersive Web Portal</title>
+  <meta name="description" content="A premium, state-of-the-art interactive web portal with beautiful glassmorphism and animated dialogs.">
+  
+  <!-- Typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Atmospheric background design -->
+  <div class="glow-orb glow-orb-1"></div>
+  <div class="glow-orb glow-orb-2"></div>
+  <div class="glow-orb glow-orb-3"></div>
+
+  <div class="app-wrapper">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-symbol">✦</span>
+        <span class="brand-name">AETHER.IO</span>
+      </div>
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        <span class="status-label">Engine Ready</span>
+      </div>
+    </header>
+
+    <main class="app-content">
+      <section class="hero-section">
+        <div class="glass-card">
+          <div class="card-tag">SYSTEM ACTIVATION</div>
+          <h1 class="hero-title">Unlock the Greeting portal</h1>
+          <p class="hero-subtitle">
+            An advanced frontend demonstration utilizing modern native APIs including `<dialog>`, `@starting-style`, and discrete top-layer entry/exit transitions.
+          </p>
+          
+          <div class="action-container">
+            <button id="btn-hello" class="btn-say-hello" aria-haspopup="dialog" aria-controls="hello-dialog">
+              <span class="btn-ripple"></span>
+              <span class="btn-content">
+                <span class="btn-text">Say Hello</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div class="footer-info">
+        <span>ANTIGRAVITY FRAMEWORK v1.0.0</span>
+        <span class="footer-separator">•</span>
+        <span>HTML5 & CSS3 NATIVE APIS</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Modal Dialog -->
+  <dialog id="hello-dialog" closedby="any" aria-labelledby="dialog-title" aria-describedby="dialog-desc">
+    <div class="dialog-inner">
+      <div class="dialog-decoration">
+        <div class="deco-circle"></div>
+      </div>
+      
+      <header class="dialog-header">
+        <div class="dialog-avatar">👋</div>
+        <button id="btn-close-icon" class="dialog-close-icon" aria-label="Close dialog">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+      
+      <div class="dialog-body">
+        <h2 id="dialog-title" class="dialog-title-text">Hello, Explorer!</h2>
+        <p id="dialog-desc" class="dialog-desc-text">
+          You have successfully triggered the native modal system. This overlay renders in the top layer, ensuring perfect z-index isolation and keyboard accessibility.
+        </p>
+        
+        <div class="telemetry-panel">
+          <div class="telemetry-stat">
+            <span class="stat-value" id="stat-clicks">0</span>
+            <span class="stat-label">Total Greetings</span>
+          </div>
+          <div class="telemetry-stat">
+            <span class="stat-value" id="stat-lang">English</span>
+            <span class="stat-label">Language Variant</span>
+          </div>
+        </div>
+      </div>
+      
+      <footer class="dialog-footer">
+        <button id="btn-close-action" class="btn-dismiss">Dismiss Portal</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Application Script -->
+  <script src="app.js" type="module"></script>
+</body>
+</html>
